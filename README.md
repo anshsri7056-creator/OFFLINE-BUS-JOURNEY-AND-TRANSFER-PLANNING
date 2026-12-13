@@ -25,5 +25,28 @@ It aims to make public transportation easier, smarter, and more accessible throu
 - Reduce dependency on internet connectivity.
 - Improve public transportation accessibility.
 
+- ## 🚀 Key Features
 
+- **Offline Route Planning:** Search bus routes without an active internet connection.
+- **Source & Destination Search:** Enter starting and destination locations.
+- **Bus Route Suggestions:** Find suitable routes for a journey.
+- **Transfer Planning:** Identify where users need to change buses.
+- **Shortest Path Calculation:** Calculate efficient routes using graph algorithms.
+- **Offline Database:** Store bus routes, stops, and schedules locally.
+- **Map Integration:** Display geographical information using OpenStreetMap.
+- **GPS Location:** Identify the user's current location when location services are available.
+- **User-Friendly Interface:** Simple and easy-to-use mobile application.
+
+## 🛠️ Technology Stack
+
+| Technology | Purpose |
+|---|---|
+| Flutter | Mobile application development |
+| Dart | Programming language |
+| SQLite | Offline local database |
+| OpenStreetMap | Map and geographical data |
+| GPS | Current location detection |
+| Dijkstra's Algorithm | Shortest path calculation |
+| BFS / Graph Search | Bus transfer and route exploration |
+| Firebase (Optional) | Authentication and online synchronization |
 
